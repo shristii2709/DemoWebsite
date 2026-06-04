@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Aspiring DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Syne: bold, techy display font | DM Mono: terminal/code feel -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ CANVAS BACKGROUND — floating particles & nebula ░░ -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ░░ CURSOR GLOW ░░ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ════════════════════════════════════
+       NAV
+  ════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>devgirl<span class="logo-bracket">/&gt;</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">about</a></li>
+      <li><a href="#skills" class="nav-link">skills</a></li>
+      <li><a href="#projects" class="nav-link">projects</a></li>
+      <li><a href="#contact" class="nav-link">contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ════════════════════════════════════
+       HERO
+  ════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+
+      <!-- Floating orbit rings -->
+      <div class="orbit orbit-1"></div>
+      <div class="orbit orbit-2"></div>
+      <div class="orbit orbit-3"></div>
+
+      <!-- Orbit icons -->
+      <div class="orbit-icon oi-1" title="AWS"><i class="fa-brands fa-aws"></i></div>
+      <div class="orbit-icon oi-2" title="Docker"><i class="fa-brands fa-docker"></i></div>
+      <div class="orbit-icon oi-3" title="Linux"><i class="fa-brands fa-linux"></i></div>
+      <div class="orbit-icon oi-4" title="GitHub"><i class="fa-brands fa-github"></i></div>
+
+      <div class="hero-text">
+        <p class="hero-greeting reveal-up delay-1">
+          <span class="terminal-prompt">$</span> Hello, Universe! 👋
+        </p>
+        <h1 class="hero-name reveal-up delay-2">
+          Priya<br /><span class="name-accent">Sharma</span>
+        </h1>
+        <div class="hero-title-wrap reveal-up delay-3">
+          <span class="title-tag">&lt;</span>
+          <span class="typed-title" id="typedTitle"></span>
+          <span class="typed-cursor">_</span>
+          <span class="title-tag">/&gt;</span>
+        </div>
+        <p class="hero-tagline reveal-up delay-4">
+          Building bridges between code and cloud ☁️ —<br />
+          one pipeline at a time.
+        </p>
+        <div class="hero-cta reveal-up delay-5">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-rocket"></i> See My Work
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fa-solid fa-paper-plane"></i> Say Hello
+          </a>
+        </div>
+      </div>
+
+      <!-- Floating badge cluster -->
+      <div class="badge-cluster">
+        <div class="badge b1 pulse">☁️ AWS Learner</div>
+        <div class="badge b2 pulse-slow">🐳 Docker</div>
+        <div class="badge b3 pulse">⚙️ CI/CD</div>
+        <div class="badge b4 pulse-slow">☸️ K8s</div>
+      </div>
+    </div>
+
+    <!-- Scroll arrow -->
+    <a href="#about" class="scroll-arrow" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ════════════════════════════════════
+       ABOUT
+  ════════════════════════════════════ -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal-up">
+        <span class="section-num">01.</span> About Me
+      </h2>
+
+      <div class="about-grid">
+        <!-- Avatar card -->
+        <div class="about-avatar-wrap reveal-left">
+          <div class="about-avatar">
+            <div class="avatar-bg"></div>
+            <div class="avatar-emoji">👩‍💻</div>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="status-pill">
+            <span class="status-dot"></span> Open to Internships
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="about-bio reveal-right">
+          <p class="bio-lead">
+            Third-year <strong>Computer Science Engineering</strong> student obsessed with
+            making software fly — reliably, repeatably, and at scale.
+          </p>
+          <p class="bio-body">
+            I discovered DevOps when I realised that shipping code is just as important as
+            writing it. Since then I've been deep-diving into <span class="highlight">AWS</span>,
+            containerisation, infrastructure-as-code, and the magic of automated pipelines.
+            When I'm not in the terminal, you'll find me sketching cloud architectures
+            on sticky notes or debugging at 2&nbsp;AM with lo-fi music playing.
+          </p>
+          <p class="bio-body">
+            I believe in <span class="highlight">learn → break → fix → repeat</span>. 
+            Every failed deployment is a lesson in disguise. 🚀
+          </p>
+
+          <div class="fun-facts">
+            <div class="fact-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <strong>B.Tech CSE</strong>
+                <span>3rd Year · 2022–2026</span>
+              </div>
+            </div>
+            <div class="fact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Dehradun, India</strong>
+                <span>UTC+5:30 🇮🇳</span>
+              </div>
+            </div>
+            <div class="fact-item">
+              <i class="fa-solid fa-mug-hot"></i>
+              <div>
+                <strong>Fuel</strong>
+                <span>Chai + Stack Overflow</span>
+              </div>
+            </div>
+            <div class="fact-item">
+              <i class="fa-solid fa-certificate"></i>
+              <div>
+                <strong>Currently Pursuing</strong>
+                <span>AWS Cloud Practitioner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+       SKILLS
+  ════════════════════════════════════ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal-up">
+        <span class="section-num">02.</span> Skills &amp; Tools
+      </h2>
+      <p class="section-sub reveal-up delay-1">
+        My current toolkit — growing every day 🌱
+      </p>
+
+      <div class="skills-grid">
+
+        <!-- Cloud -->
+        <div class="skill-card reveal-up delay-1" data-glow="#FF9900">
+          <div class="skill-card-icon" style="background: linear-gradient(135deg,#FF9900,#FFB84D);">
+            <i class="fa-brands fa-aws"></i>
+          </div>
+          <h3>Cloud / AWS</h3>
+          <ul class="skill-list">
+            <li><i class="fa-solid fa-check"></i> EC2, S3, RDS</li>
+            <li><i class="fa-solid fa-check"></i> IAM &amp; Security Groups</li>
+            <li><i class="fa-solid fa-check"></i> Lambda &amp; Serverless</li>
+            <li><i class="fa-solid fa-check"></i> CloudWatch &amp; Logging</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="65">
+              <div class="skill-fill" style="--pct:65%;--color:#FF9900;"></div>
+            </div>
+            <span>65%</span>
+          </div>
+        </div>
+
+        <!-- Containers -->
+        <div class="skill-card reveal-up delay-2" data-glow="#2496ED">
+          <div class="skill-card-icon" style="background: linear-gradient(135deg,#2496ED,#66b8f5);">
+            <i class="fa-brands fa-docker"></i>
+          </div>
+          <h3>Containers</h3>
+          <ul class="skill-list">
+            <li><i class="fa-solid fa-check"></i> Docker &amp; Compose</li>
+            <li><i class="fa-solid fa-check"></i> Kubernetes basics</li>
+            <li><i class="fa-solid fa-check"></i> Helm charts</li>
+            <li><i class="fa-solid fa-check"></i> ECR / DockerHub</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="70">
+              <div class="skill-fill" style="--pct:70%;--color:#2496ED;"></div>
+            </div>
+            <span>70%</span>
+          </div>
+        </div>
+
+        <!-- CI/CD -->
+        <div class="skill-card reveal-up delay-3" data-glow="#D33833">
+          <div class="skill-card-icon" style="background: linear-gradient(135deg,#D33833,#e87472);">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3>CI/CD Pipelines</h3>
+          <ul class="skill-list">
+            <li><i class="fa-solid fa-check"></i> Jenkins</li>
+            <li><i class="fa-solid fa-check"></i> GitHub Actions</li>
+            <li><i class="fa-solid fa-check"></i> Pipeline scripting</li>
+            <li><i class="fa-solid fa-check"></i> Automated testing</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="60">
+              <div class="skill-fill" style="--pct:60%;--color:#D33833;"></div>
+            </div>
+            <span>60%</span>
+          </div>
+        </div>
+
+        <!-- IaC -->
+        <div class="skill-card reveal-up delay-4" data-glow="#7B42BC">
+          <div class="skill-card-icon" style="background: linear-gradient(135deg,#7B42BC,#9F7AEA);">
+            <i class="fa-solid fa-code-branch"></i>
+          </div>
+          <h3>Infra as Code</h3>
+          <ul class="skill-list">
+            <li><i class="fa-solid fa-check"></i> Terraform</li>
+            <li><i class="fa-solid fa-check"></i> AWS CloudFormation</li>
+            <li><i class="fa-solid fa-check"></i> Ansible basics</li>
+            <li><i class="fa-solid fa-check"></i> Version control with Git</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="55">
+              <div class="skill-fill" style="--pct:55%;--color:#7B42BC;"></div>
+            </div>
+            <span>55%</span>
+          </div>
+        </div>
+
+        <!-- Monitoring -->
+        <div class="skill-card reveal-up delay-5" data-glow="#E6522C">
+          <div class="skill-card-icon" style="background: linear-gradient(135deg,#E6522C,#f08060);">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3>Monitoring</h3>
+          <ul class="skill-list">
+            <li><i class="fa-solid fa-check"></i> Prometheus</li>
+            <li><i class="fa-solid fa-check"></i> Grafana dashboards</li>
+            <li><i class="fa-solid fa-check"></i> AWS CloudWatch</li>
+            <li><i class="fa-solid fa-check"></i> Log aggregation</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="50">
+              <div class="skill-fill" style="--pct:50%;--color:#E6522C;"></div>
+            </div>
+            <span>50%</span>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="skill-card reveal-up delay-6" data-glow="#9F7AEA">
+          <div class="skill-card-icon" style="background: linear-gradient(135deg,#6B46C1,#B794F4);">
+            <i class="fa-solid fa-terminal"></i>
+          </div>
+          <h3>Languages &amp; Scripting</h3>
+          <ul class="skill-list">
+            <li><i class="fa-solid fa-check"></i> Python (automation)</li>
+            <li><i class="fa-solid fa-check"></i> Bash / Shell</li>
+            <li><i class="fa-solid fa-check"></i> YAML / JSON</li>
+            <li><i class="fa-solid fa-check"></i> JavaScript basics</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="75">
+              <div class="skill-fill" style="--pct:75%;--color:#9F7AEA;"></div>
+            </div>
+            <span>75%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+       PROJECTS
+  ════════════════════════════════════ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal-up">
+        <span class="section-num">03.</span> Projects
+      </h2>
+      <p class="section-sub reveal-up delay-1">
+        Things I've built, broken, and fixed ✨
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- Project card 1 -->
+        <div class="project-card reveal-up delay-1">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-brands fa-aws"></i></div>
+            <div class="project-links">
+              <a href="#" class="icon-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="icon-link" title="Live"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">AWS Static Site Deployment</h3>
+          <p class="project-desc">
+            Automated deployment of a static website using S3 + CloudFront + Route 53. 
+            Set up CI/CD pipeline with GitHub Actions to auto-deploy on every push.
+          </p>
+          <div class="project-tags">
+            <span class="tag">AWS S3</span>
+            <span class="tag">CloudFront</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Route 53</span>
+          </div>
+        </div>
+
+        <!-- Project card 2 -->
+        <div class="project-card reveal-up delay-2">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-brands fa-docker"></i></div>
+            <div class="project-links">
+              <a href="#" class="icon-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="icon-link" title="Live"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Dockerised Flask App</h3>
+          <p class="project-desc">
+            Containerised a Python Flask REST API using Docker with multi-stage builds.
+            Orchestrated with Docker Compose including Nginx reverse proxy and PostgreSQL.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Docker</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- Project card 3 -->
+        <div class="project-card reveal-up delay-3">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-gears"></i></div>
+            <div class="project-links">
+              <a href="#" class="icon-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="icon-link" title="Live"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Jenkins CI/CD Pipeline</h3>
+          <p class="project-desc">
+            Built a full CI/CD pipeline using Jenkins for a Node.js app — automated 
+            build, test, Docker image push to ECR, and deployment to EC2.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Jenkins</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">ECR</span>
+            <span class="tag">EC2</span>
+          </div>
+        </div>
+
+        <!-- Project card 4 — Coming Soon -->
+        <div class="project-card project-wip reveal-up delay-4">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-code-branch"></i></div>
+            <div class="wip-badge">🔨 WIP</div>
+          </div>
+          <h3 class="project-title">Terraform AWS Infrastructure</h3>
+          <p class="project-desc">
+            Provisioning a complete VPC setup with public/private subnets, NAT gateway,
+            ECS cluster, and RDS using Terraform modules. Coming soon!
+          </p>
+          <div class="project-tags">
+            <span class="tag">Terraform</span>
+            <span class="tag">VPC</span>
+            <span class="tag">ECS</span>
+            <span class="tag">RDS</span>
+          </div>
+        </div>
+
+        <!-- Project card 5 — Coming Soon -->
+        <div class="project-card project-wip reveal-up delay-5">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-ship"></i></div>
+            <div class="wip-badge">🔨 WIP</div>
+          </div>
+          <h3 class="project-title">Kubernetes Cluster on EKS</h3>
+          <p class="project-desc">
+            Deploying a microservices app on Amazon EKS with Helm charts, 
+            Horizontal Pod Autoscaler, and Prometheus + Grafana monitoring stack.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Kubernetes</span>
+            <span class="tag">EKS</span>
+            <span class="tag">Helm</span>
+            <span class="tag">Prometheus</span>
+          </div>
+        </div>
+
+        <!-- More coming -->
+        <div class="project-card project-ghost reveal-up delay-6">
+          <div class="ghost-inner">
+            <div class="ghost-icon">🌱</div>
+            <p>More projects being grown in the lab…</p>
+            <a href="https://github.com" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> Watch on GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+       CONTACT
+  ════════════════════════════════════ -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal-up">
+        <span class="section-num">04.</span> Contact
+      </h2>
+      <p class="section-sub reveal-up delay-1">
+        Let's build something awesome together ✉️
+      </p>
+
+      <div class="contact-wrap">
+        <div class="contact-left reveal-left">
+          <p class="contact-intro">
+            I'm always looking for interesting conversations, internship opportunities,
+            and open-source collaborations. Whether you want to talk DevOps, cloud
+            architecture, or just swap memes — my inbox is always open!
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:priya@example.com" class="contact-link" title="Email">
+              <div class="cl-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="cl-text">
+                <span>Email</span>
+                <strong>priya@example.com</strong>
+              </div>
+              <i class="fa-solid fa-arrow-right cl-arrow"></i>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="contact-link" title="GitHub">
+              <div class="cl-icon"><i class="fa-brands fa-github"></i></div>
+              <div class="cl-text">
+                <span>GitHub</span>
+                <strong>@priya-sharma-dev</strong>
+              </div>
+              <i class="fa-solid fa-arrow-right cl-arrow"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link" title="LinkedIn">
+              <div class="cl-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="cl-text">
+                <span>LinkedIn</span>
+                <strong>Priya Sharma</strong>
+              </div>
+              <i class="fa-solid fa-arrow-right cl-arrow"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="contact-link" title="Twitter/X">
+              <div class="cl-icon"><i class="fa-brands fa-x-twitter"></i></div>
+              <div class="cl-text">
+                <span>Twitter / X</span>
+                <strong>@priya_devops</strong>
+              </div>
+              <i class="fa-solid fa-arrow-right cl-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Terminal card -->
+        <div class="terminal-card reveal-right">
+          <div class="terminal-bar">
+            <span class="tb-dot tb-red"></span>
+            <span class="tb-dot tb-yellow"></span>
+            <span class="tb-dot tb-green"></span>
+            <span class="tb-title">priya@devbox:~</span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <div class="t-line"><span class="t-prompt">$</span> whoami</div>
+            <div class="t-output">priya_sharma — devops learner</div>
+            <div class="t-line"><span class="t-prompt">$</span> cat status.txt</div>
+            <div class="t-output">✅ Available for internships (2025)</div>
+            <div class="t-output">✅ Open to open-source collab</div>
+            <div class="t-output">✅ Always up for a chat ☕</div>
+            <div class="t-line"><span class="t-prompt">$</span> echo "Let's connect!"</div>
+            <div class="t-output t-highlight">Let's connect!</div>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-blink">▌</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">
+        Designed &amp; built with <span class="heart">♥</span> &amp; ☕ by <strong>Priya Sharma</strong>
+      </p>
+      <p class="footer-tech">
+        <span class="tag-small">HTML5</span>
+        <span class="tag-small">CSS3</span>
+        <span class="tag-small">Vanilla JS</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
