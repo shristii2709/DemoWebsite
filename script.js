@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   PRIYA SHARMA — DevOps Portfolio · script.js
+   Shristi Dimri  — DevOps Portfolio · script.js
    Sections:
    1. Canvas Nebula Background
    2. Custom Cursor Glow
